@@ -54,9 +54,9 @@ def box_line(text, w, border_color=Fore.MAGENTA, text_color=Fore.WHITE, bright=F
     for chunk in wrapped:
         padded = f"{prefix}{chunk}".ljust(inner)
         lines.append(
-            f"{border_color}{Style.BRIGHT}║"
+            f"{border_color}{Style.BRIGHT}  ║"
             f"{text_color}{style}{padded}"
-            f"{border_color}{Style.BRIGHT}║"
+            f"{border_color}{Style.BRIGHT}  ║"
         )
     return "\n".join(lines)
 

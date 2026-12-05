@@ -11,7 +11,7 @@ A Python CLI tool for scanning URLs for phishing indicators, risky schemes, redi
 ## Installation
 
 ```bash
-git clone [https://github.com/codex1971/CodexBD-URLchecker.git](https://github.com/codex1971/CodexBD-URLchecker.git)
+git clone https://github.com/codex1971/CodexBD-URLchecker.git
 cd CodexBD-URLchecker
 pip install -r requirements.txt
 python CodexBD-URLchecker.py
